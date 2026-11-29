@@ -1,29 +1,20 @@
 # Hi, I'm Guna Chand
 
-**Full-Stack Developer (React, React Native & Java)**  
-4+ years of experience building scalable, user-focused web and mobile applications.  
-I enjoy crafting clean UIs and robust backends that bring ideas to life.  
-Currently building [Deckr](https://deckr.to).
+Founder of [Deckr](https://deckr.to) and a full-stack developer. Before Deckr, I built enterprise apps for Apple and shipped production mobile apps with React Native.
 
----
+### Recently built
 
-### Tech Stack
+- A presentation player that ships as one self-contained HTML file: narration, captions that follow the voice word by word, and motion, all working offline from a USB stick
+- An MCP server with OAuth 2.1 and PKCE, so Claude, ChatGPT and other assistants can create and edit presentations for a signed-in user
+- A generation pipeline that plans, writes and designs every page, then checks each number, name and quote against the source material
+- A reader that takes a website's logo, colours and fonts, matching licensed fonts to their nearest open look-alike
+- Diagrams laid out by code (cycles, flows, hubs, funnels, timelines) so every arrow lands where it should
+- Usage-based billing on Stripe, metered per model call, with holds and settlement
 
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React%20Native-%23007ACC.svg?style=for-the-badge&logo=react&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+### Stack
 
----
+TypeScript · React · React Native · Next.js · Node.js · Java · Spring Boot · Postgres · Supabase · Stripe
 
-### Portfolio  
-Check out my work and projects here [**gunachand.com**](https://gunachand.com)
+### Elsewhere
 
----
-
-### Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/guna-chand)
+[gunachand.com](https://gunachand.com) · [LinkedIn](https://www.linkedin.com/in/guna-chand/)
